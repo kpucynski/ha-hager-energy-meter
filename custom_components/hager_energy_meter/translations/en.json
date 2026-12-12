@@ -1,0 +1,197 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Device is already configured"
+        },
+        "error": {
+            "cannot_connect": "Failed to connect",
+            "not_hager": "The device answered but does not identify itself as a Hager energy meter.",
+            "unknown": "Unexpected error"
+        },
+        "step": {
+            "user": {
+                "data": {
+                    "device_id": "Modbus device ID",
+                    "host": "Host",
+                    "port": "Port"
+                },
+                "data_description": {
+                    "device_id": "The Modbus address set on the meter (Configuration menu on its display).",
+                    "host": "The hostname or IP address of the Modbus TCP gateway the meter is wired to.",
+                    "port": "The Modbus TCP port of the gateway."
+                }
+            }
+        }
+    },
+    "exceptions": {
+        "update_failed": {
+            "message": "Error communicating with {host}: {error}"
+        }
+    },
+    "entity": {
+        "sensor": {
+            "voltage_l1": {
+                "name": "Voltage L1"
+            },
+            "voltage_l2": {
+                "name": "Voltage L2"
+            },
+            "voltage_l3": {
+                "name": "Voltage L3"
+            },
+            "voltage_l1_l2": {
+                "name": "Voltage L1-L2"
+            },
+            "voltage_l2_l3": {
+                "name": "Voltage L2-L3"
+            },
+            "voltage_l3_l1": {
+                "name": "Voltage L3-L1"
+            },
+            "frequency": {
+                "name": "Frequency"
+            },
+            "current_l1": {
+                "name": "Current L1"
+            },
+            "current_l2": {
+                "name": "Current L2"
+            },
+            "current_l3": {
+                "name": "Current L3"
+            },
+            "current_n": {
+                "name": "Current neutral"
+            },
+            "power": {
+                "name": "Power"
+            },
+            "power_l1": {
+                "name": "Power L1"
+            },
+            "power_l2": {
+                "name": "Power L2"
+            },
+            "power_l3": {
+                "name": "Power L3"
+            },
+            "reactive_power": {
+                "name": "Reactive power"
+            },
+            "reactive_power_l1": {
+                "name": "Reactive power L1"
+            },
+            "reactive_power_l2": {
+                "name": "Reactive power L2"
+            },
+            "reactive_power_l3": {
+                "name": "Reactive power L3"
+            },
+            "apparent_power": {
+                "name": "Apparent power"
+            },
+            "apparent_power_l1": {
+                "name": "Apparent power L1"
+            },
+            "apparent_power_l2": {
+                "name": "Apparent power L2"
+            },
+            "apparent_power_l3": {
+                "name": "Apparent power L3"
+            },
+            "power_factor": {
+                "name": "Power factor"
+            },
+            "power_factor_l1": {
+                "name": "Power factor L1"
+            },
+            "power_factor_l2": {
+                "name": "Power factor L2"
+            },
+            "power_factor_l3": {
+                "name": "Power factor L3"
+            },
+            "energy_import": {
+                "name": "Energy import"
+            },
+            "energy_export": {
+                "name": "Energy export"
+            },
+            "reactive_energy_import": {
+                "name": "Reactive energy import"
+            },
+            "reactive_energy_export": {
+                "name": "Reactive energy export"
+            },
+            "energy_import_l1": {
+                "name": "Energy import L1"
+            },
+            "energy_import_l2": {
+                "name": "Energy import L2"
+            },
+            "energy_import_l3": {
+                "name": "Energy import L3"
+            },
+            "energy_export_l1": {
+                "name": "Energy export L1"
+            },
+            "energy_export_l2": {
+                "name": "Energy export L2"
+            },
+            "energy_export_l3": {
+                "name": "Energy export L3"
+            },
+            "energy_import_t1": {
+                "name": "Energy import tariff 1"
+            },
+            "energy_import_t2": {
+                "name": "Energy import tariff 2"
+            },
+            "energy_import_t3": {
+                "name": "Energy import tariff 3"
+            },
+            "energy_import_t4": {
+                "name": "Energy import tariff 4"
+            },
+            "energy_import_t5": {
+                "name": "Energy import tariff 5"
+            },
+            "energy_import_t6": {
+                "name": "Energy import tariff 6"
+            },
+            "energy_import_t7": {
+                "name": "Energy import tariff 7"
+            },
+            "energy_import_t8": {
+                "name": "Energy import tariff 8"
+            },
+            "energy_export_t1": {
+                "name": "Energy export tariff 1"
+            },
+            "energy_export_t2": {
+                "name": "Energy export tariff 2"
+            },
+            "energy_export_t3": {
+                "name": "Energy export tariff 3"
+            },
+            "energy_export_t4": {
+                "name": "Energy export tariff 4"
+            },
+            "energy_export_t5": {
+                "name": "Energy export tariff 5"
+            },
+            "energy_export_t6": {
+                "name": "Energy export tariff 6"
+            },
+            "energy_export_t7": {
+                "name": "Energy export tariff 7"
+            },
+            "energy_export_t8": {
+                "name": "Energy export tariff 8"
+            },
+            "active_tariff": {
+                "name": "Active tariff"
+            }
+        }
+    }
+}
